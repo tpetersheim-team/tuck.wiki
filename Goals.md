@@ -3,7 +3,7 @@
 ## MVP
 Login to my account and rebalance portfolio of assets automatically.
 
-- Login process
+- Login
 - View current portfolio
   - See symbols, current dollars, current percentages
 - Allow entering new allocation percentages for portfolio
